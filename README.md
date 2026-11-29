@@ -2,55 +2,29 @@
 
 A curated directory of apps built for ChatGPT with the OpenAI Apps SDK, plus templates, frameworks and dev tools for building them.
 
-## 📑 Table of Contents
 
-- [Community Apps (4)](#community-apps)
-- [Dev & Testing Tools (3)](#dev--testing-tools)
-- [Frameworks & SDKs (3)](#frameworks--sdks)
-- [Hosting & Deployment (2)](#hosting--deployment)
-- [Partner Apps (8)](#partner-apps)
-- [Starter Templates (2)](#starter-templates)
+> **1,507 items in 6 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [chatgpt-apps.ever.works](https://chatgpt-apps.ever.works).
 
+## 📑 Categories
 
-## Community Apps
+- [Partner Apps](categories/partner-apps.md) (928)
+- [Community Apps](categories/community-apps.md) (541)
+- [Dev & Testing Tools](categories/dev-and-testing-tools.md) (26)
+- [Frameworks & SDKs](categories/frameworks-and-sdks.md) (4)
+- [Hosting & Deployment](categories/hosting-and-deployment.md) (6)
+- [Starter Templates](categories/starter-templates.md) (2)
 
-- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - Open-source autonomous AI agent framework that chains LLM thoughts to achieve user-defined goals. Can be self-hosted and extended with plugins. MIT licensed. ([Read more](/details/autogpt.md)) `Open Source` `Self-Hosted` `AI-Powered` `API`
-- [CrewAI](https://crewai.com/) - Open-source Python framework for orchestrating role-playing autonomous AI agents. Supports collaborative agent teams and tool use. Apache 2.0 licensed. ([Read more](/details/crewai.md)) `Open Source` `API` `AI-Powered` `Self-Hosted`
-- [Gradio](https://gradio.app/) - Open-source Python library for building UIs for machine learning models and AI applications. Can be self-hosted or deployed to Hugging Face Spaces. MIT licensed. ([Read more](/details/gradio.md)) `Open Source` `Self-Hosted` `AI-Powered` `API`
-- [mcp-use](https://github.com/mcp-use/mcp-use) - Open-source Python client library for interacting with Model Context Protocol servers. Enables applications to connect to MCP-compatible tools and data sources. MIT licensed. ([Read more](/details/mcp-use.md)) `Open Source` `Self-Hosted` `API` `AI-Powered`
+## ⭐ Featured
 
-## Dev & Testing Tools
-
-- [Langfuse](https://langfuse.com/) - Open-source observability and analytics platform for LLM applications. Offers tracing, evaluations, and prompt management. Self-hosted or cloud-managed. ([Read more](/details/langfuse.md)) `Open Source` `Self-Hosted` `Freemium` `API` `AI-Powered`
-- [LangSmith](https://smith.langchain.com/) - Developer platform for tracing, testing, and monitoring LLM applications built with LangChain. Provides debugging and evaluation tools. Paid plans available. ([Read more](/details/langsmith.md)) `Paid` `API` `AI-Powered` `Enterprise`
-- [Promptfoo](https://promptfoo.dev/) - Open-source testing and evaluation framework for LLM applications. Supports red teaming, benchmarking, and continuous integration. Apache 2.0 licensed. ([Read more](/details/promptfoo.md)) `Open Source` `Self-Hosted` `API` `AI-Powered`
-
-## Frameworks & SDKs
-
-- [LangChain](https://langchain.com/) - Open-source framework for developing applications powered by language models. Includes tools for chaining models, agents, and data retrieval. MIT licensed. ([Read more](/details/langchain.md)) `Open Source` `API` `AI-Powered` `Self-Hosted`
-- [LlamaIndex](https://www.llamaindex.ai/) - Open-source data framework for connecting large language models to external data. Supports indexing, retrieval, and agent workflows. MIT licensed. ([Read more](/details/llamaindex.md)) `Open Source` `API` `AI-Powered` `Self-Hosted`
-- [Vercel AI SDK](https://sdk.vercel.ai/) - Open-source TypeScript SDK for building AI applications with streaming interfaces. Supports React, Next.js, Vue, Svelte, and Node.js. MIT licensed. ([Read more](/details/vercel-ai-sdk.md)) `Open Source` `API` `AI-Powered` `Free Plan`
-
-## Hosting & Deployment
-
-- [Hugging Face Spaces](https://huggingface.co/spaces) - Free hosting platform for machine learning demos and AI applications. Supports Gradio, Streamlit, and static HTML apps with GPU options. Community and paid tiers. ([Read more](/details/hugging-face-spaces.md)) `Free Plan` `Cloud` `AI-Powered` `Freemium`
-- [Railway](https://railway.app/) - Cloud deployment platform for hosting web apps, databases, and AI services. Supports Git-based deployments and environment variables. Free tier available. ([Read more](/details/railway.md)) `Freemium` `Cloud` `API`
-
-## Partner Apps
-
-- [Booking.com](https://www.booking.com/) - Official ChatGPT integration for searching hotels, flights, and rental cars. Users can ask travel questions and receive booking options directly in ChatGPT. Free to use; purchases are paid. ([Read more](/details/booking-com.md)) `AI-Powered` `Travel` `Free Plan` `API` `Free`
-- [Canva](https://www.canva.com/) - ChatGPT plugin that lets users create designs, presentations, and social media graphics using natural language. Accessible via Canva's free and paid plans. Freemium. ([Read more](/details/canva.md)) `AI-Powered` `Design` `Freemium` `API`
-- [Coursera](https://www.coursera.org/) - ChatGPT integration for discovering courses and specializations from universities and companies. Users can request recommendations and enroll through Coursera. Free to browse; courses may be paid. ([Read more](/details/coursera.md)) `AI-Powered` `Education` `Freemium` `API`
-- [Expedia](https://www.expedia.com/) - ChatGPT travel plugin for booking hotels, flights, and activities. Users can plan trips and receive itinerary suggestions through conversational queries. Free to use; bookings are paid. ([Read more](/details/expedia.md)) `AI-Powered` `Travel` `Free Plan` `API` `Free`
-- [Figma](https://www.figma.com/) - ChatGPT plugin for generating and editing Figma designs using text prompts. Supports design creation and iteration within the Figma editor. Free plan available; paid tiers for teams. ([Read more](/details/figma.md)) `AI-Powered` `Design` `Freemium` `API`
-- [Instacart](https://www.instacart.com/) - ChatGPT integration for grocery shopping and meal planning. Users can ask for recipes and add ingredients to an Instacart cart for delivery. Free to use; groceries are paid. ([Read more](/details/instacart.md)) `AI-Powered` `Grocery` `Free Plan` `API` `Free`
-- [Spotify](https://www.spotify.com/) - ChatGPT integration for discovering music and playlists based on natural language requests. Users can get recommendations and play tracks via Spotify. Free and Premium tiers available. ([Read more](/details/spotify.md)) `AI-Powered` `Music` `Freemium` `API`
-- [Zillow](https://www.zillow.com/) - ChatGPT plugin for searching homes for sale or rent. Users can ask about listings, prices, and neighborhoods and receive Zillow results. Free to browse. ([Read more](/details/zillow.md)) `AI-Powered` `Real Estate` `Free Plan` `API` `Free`
-
-## Starter Templates
-
-- [OpenAI API Quickstart](https://platform.openai.com/) - Official starter guide and code templates for building applications with the OpenAI API. Includes examples for completions, assistants, and function calling. Free to access. ([Read more](/details/openai-api-quickstart.md)) `Free Plan` `API` `AI-Powered` `Free`
-- [Vercel Next.js AI Template](https://vercel.com/) - Official Next.js template from Vercel for building AI-powered web applications using the Vercel AI SDK. Includes chat and streaming UI components. Free to use. ([Read more](/details/vercel-next-js-ai-template.md)) `Free Plan` `API` `AI-Powered` `Free`
+- [Asana](https://asana.com) - Asana turns chats into actions for task and project management. It is available as a ChatGPT app and at asana.com. ([Read more](/details/asana.md)) `Project Management` `Task Management`
+- [ClickUp](https://clickup.com) - ClickUp automates projects, docs, and reports for all-in-one project management. It is available as a ChatGPT app and at clickup.com. ([Read more](/details/clickup.md)) `Project Management` `Automation`
+- [Consensus](https://consensus.app) - Consensus is a platform for exploring scientific research, providing AI-powered scientific literature synthesis. The platform is available at consensus.app. ([Read more](/details/consensus.md)) `Scientific Research` `Literature Synthesis` `AI Powered`
+- [Elicit](https://elicit.com) - Elicit is an AI research assistant for evidence-based literature review, enabling search of scientific literature. The platform is available at elicit.com. ([Read more](/details/elicit.md)) `Ai Research Assistant` `Literature Review` `Scientific Literature`
+- [Linear](https://linear.app) - Linear is a platform for planning and building products, focused on engineering issue tracking. It is available as a ChatGPT app and at linear.app. ([Read more](/details/linear.md)) `Engineering` `Issue Tracking` `Product Development`
+- [Miro](https://miro.com) - Miro is a visual collaboration whiteboard for mapping out ideas, workflows, and diagrams with a team in a shared canvas. It is available as a ChatGPT app and at miro.com. ([Read more](/details/miro.md)) `Visual Collaboration` `Whiteboard` `Diagrams`
+- [Monday.com](https://monday.com) - Monday.com is a Work OS for managing work in monday.com, focused on cross-functional projects. It is available as a ChatGPT app and at monday.com. ([Read more](/details/mondaycom.md)) `Work Os` `Project Management` `Cross Functional`
+- [Realtor.com](https://www.realtor.com) - Realtor.com is a platform for home and rental listings, enabling search of homes for sale and rentals across the US. The platform is available at realtor.com. ([Read more](/details/realtorcom.md)) `Real Estate` `Home Listings` `Rental Listings` `Us`
+- [Todoist: To Do List & Calendar](https://chatgpt.com/apps/todoist-to-do-list-calendar/asdk_app_6943b73823548191a9f9216c6790c453) - Todoist is a ChatGPT app for to-do list and task planning. It adds tasks, sets reminders, and reviews to-do lists. Available through the ChatGPT apps platform. ([Read more](/details/todoist-to-do-list-calendar.md)) `Todo List` `Task Planner` `Reminders`
 
 
 ## ™️ Legal
