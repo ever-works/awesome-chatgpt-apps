@@ -3,12 +3,12 @@
 A curated directory of apps built for ChatGPT with the OpenAI Apps SDK, plus templates, frameworks and dev tools for building them.
 
 
-> **1,507 items in 6 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [chatgpt-apps.ever.works](https://chatgpt-apps.ever.works).
+> **1,509 items in 6 categories.** The full list is too large for one GitHub page, so each category has its own page. You can also browse and search everything on [chatgpt-apps.ever.works](https://chatgpt-apps.ever.works).
 
 ## 📑 Categories
 
-- [Partner Apps](categories/partner-apps.md) (928)
-- [Community Apps](categories/community-apps.md) (541)
+- [Partner Apps](categories/partner-apps.md) (929)
+- [Community Apps](categories/community-apps.md) (542)
 - [Dev & Testing Tools](categories/dev-and-testing-tools.md) (26)
 - [Frameworks & SDKs](categories/frameworks-and-sdks.md) (4)
 - [Hosting & Deployment](categories/hosting-and-deployment.md) (6)
